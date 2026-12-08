@@ -1,14 +1,26 @@
-name: Python mini-project tests
+name: Python portfolio tests
 on:
   push:
     paths:
       - "projects/**"
       - "tests/**"
+      - "customer-retention-cohort-analytics/**"
+      - "data-quality-validation-pipeline/**"
+      - "industrial-carbon-emissions-analytics/**"
+      - "llm-response-evaluation-metrics/**"
+      - "sql-revenue-performance-analytics/**"
+      - "energy-consumption-anomaly-detection/**"
       - ".github/workflows/python-mini-projects.yml"
   pull_request:
     paths:
       - "projects/**"
       - "tests/**"
+      - "customer-retention-cohort-analytics/**"
+      - "data-quality-validation-pipeline/**"
+      - "industrial-carbon-emissions-analytics/**"
+      - "llm-response-evaluation-metrics/**"
+      - "sql-revenue-performance-analytics/**"
+      - "energy-consumption-anomaly-detection/**"
       - ".github/workflows/python-mini-projects.yml"
 permissions:
   contents: read
@@ -21,3 +33,14 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m unittest discover -s tests -v
+      - name: Smoke-test each CLI example
+        run: |
+          python -m projects.document_text_frequency_analytics README.md
+          python -m projects.secure_credential_and_token_demo
+          python customer-retention-cohort-analytics/main.py
+          python data-quality-validation-pipeline/main.py
+          python industrial-carbon-emissions-analytics/main.py
+          python llm-response-evaluation-metrics/main.py
+          python sql-revenue-performance-analytics/main.py
+          python -m projects.personal_finance_spending_analytics --file "${RUNNER_TEMP}/expenses.csv" add Food 12.50
+          python -m projects.personal_finance_spending_analytics --file "${RUNNER_TEMP}/expenses.csv" summary
