@@ -1,0 +1,5 @@
+website,date,health_score,broken_links,missing_titles,missing_descriptions,lcp_ms
+https://example.com,2026-11-01,72,8,4,10,3100
+https://example.com,2026-12-01,85,2,1,5,2400
+https://example.org,2026-11-01,90,1,0,2,2100
+https://example.org,2026-12-01,84,3,0,4,2700
