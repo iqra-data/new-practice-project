@@ -2,6 +2,8 @@ name: Python portfolio tests
 on:
   push:
     paths:
+      - "**/*.py"
+      - "**/*.csv"
       - "projects/**"
       - "tests/**"
       - "customer-retention-cohort-analytics/**"
@@ -13,6 +15,8 @@ on:
       - ".github/workflows/python-mini-projects.yml"
   pull_request:
     paths:
+      - "**/*.py"
+      - "**/*.csv"
       - "projects/**"
       - "tests/**"
       - "customer-retention-cohort-analytics/**"
@@ -44,3 +48,5 @@ jobs:
           python sql-revenue-performance-analytics/main.py
           python -m projects.personal_finance_spending_analytics --file "${RUNNER_TEMP}/expenses.csv" add Food 12.50
           python -m projects.personal_finance_spending_analytics --file "${RUNNER_TEMP}/expenses.csv" summary
+
+          python seo-audit-monitoring/main.py seo-audit-monitoring/sample_audits.csv
