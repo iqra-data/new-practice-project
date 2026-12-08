@@ -2,29 +2,29 @@
 
 These examples are intentionally small and use only Python 3.10+ standard-library modules.
 
-## 1. Expense tracker
+## 1. Personal Finance Spending Analytics
 
 Add expenses to a local CSV and print category totals:
 
 ```bash
-python -m projects.expense_tracker --file /tmp/expenses.csv add Food 12.50
-python -m projects.expense_tracker --file /tmp/expenses.csv summary
+python -m projects.personal_finance_spending_analytics --file /tmp/expenses.csv add Food 12.50
+python -m projects.personal_finance_spending_analytics --file /tmp/expenses.csv summary
 ```
 
 The tracker validates positive finite amounts, but it does not support currency conversion or concurrent file updates.
 
-## 2. Text analyzer
+## 2. Document Text Frequency Analytics
 
 ```bash
-python -m projects.text_analyzer PROJECTS.md
+python -m projects.document_text_frequency_analytics PROJECTS.md
 ```
 
 Reports character, line, word and unique-word counts, plus frequent words.
 
-## 3. Authentication basics (educational only)
+## 3. Secure Credential and Token Demo (educational only)
 
 ```bash
-python -m projects.auth_basics
+python -m projects.secure_credential_and_token_demo
 ```
 
 **Components:** `hash_password` salts and hashes a password with PBKDF2-HMAC-SHA256; `verify_password` compares the derived value in constant time; `issue_token` signs a base64url-encoded JSON payload with HMAC-SHA256; `validate_token` checks the signature and expiry before returning the subject.
