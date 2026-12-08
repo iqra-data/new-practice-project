@@ -13,6 +13,6 @@ AI-assisted educational Python projects using synthetic examples.
 - [Industrial carbon emissions analytics](industrial-carbon-emissions-analytics/)
 - [LLM response evaluation metrics](llm-response-evaluation-metrics/)
 
-- [SEO audit monitoring and performance tracker](seo-audit-monitoring/)
+- [SEO Intelligence & Website Monitoring Dashboard](seo-audit-monitoring/)
 
 See [project documentation](PROJECTS.md) for the original modules. Run all tests with `python -m unittest discover -s tests -v`.
