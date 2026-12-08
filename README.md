@@ -66,3 +66,7 @@ See [PROJECTS.md](PROJECTS.md) and each project's README for the individual run 
 ---
 
 <sub>Focused on clear documentation, reproducible examples, and meaningful project names.</sub>
+
+## Monthly case studies
+
+- [November 2026 Digital Commerce & Search Performance Report](digital-commerce-performance-report/) — synthetic reporting case study created in December 2026.
