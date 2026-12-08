@@ -5,9 +5,9 @@ import unittest
 from decimal import Decimal
 from pathlib import Path
 
-from projects.auth_basics import hash_password, issue_token, validate_token, verify_password
-from projects.expense_tracker import add_expense, totals
-from projects.text_analyzer import analyze
+from projects.secure_credential_and_token_demo import hash_password, issue_token, validate_token, verify_password
+from projects.personal_finance_spending_analytics import add_expense, totals
+from projects.document_text_frequency_analytics import analyze
 
 
 class ProjectTests(unittest.TestCase):
